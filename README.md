@@ -58,8 +58,9 @@ The repository does not include the CheXpert dataset or trained model checkpoint
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/vedaaaaaaaaant/RadiTriage.git
-cd RadiTriage
+git clone https://github.com/avdhutkale8888/RadiTriageAI-Major-Project.git
+
+cd RadiTriageAI-Major-Project
 ```
 
 ### 2. Set up Python
